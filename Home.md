@@ -9,4 +9,4 @@ Welcome to the dnd wiki!
   - Skill Test
   - Combat
 * [Character Creation](#building)
-* [Items](/items.md)
+* [Items](items)
