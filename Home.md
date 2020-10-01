@@ -5,7 +5,7 @@ Welcome to the dnd wiki!
 
 ## Table of Contents
 * [Introduction](#summary)
-* [How to Play](#technologies)
+* [How to Play](#howtoplay)
   - Skill Test
   - Combat
 * [Character Creation](characters)
