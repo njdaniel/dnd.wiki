@@ -18,3 +18,16 @@ Welcome to the dnd wiki!
   - Skills
   - Name
 * [Items](items)
+  - Money
+  - Weapons
+  - Armor
+  - Wages
+  - Services
+  - Animals & Vehicles
+  - Black Market
+  - Bureaucratic Tools
+  - Clothing
+  - Commodities
+  - Entertainment
+  - Housing and Property
+  - Illumination
