@@ -8,5 +8,13 @@ Welcome to the dnd wiki!
 * [How to Play](#technologies)
   - Skill Test
   - Combat
-* [Character Creation](#building)
+* [Character Creation](characters)
+  - Race
+  - Ancestry
+  - Gender
+  - Professions
+  - Attributes
+  - Background
+  - Skills
+  - Name
 * [Items](items)
