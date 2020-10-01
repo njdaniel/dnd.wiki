@@ -6,7 +6,7 @@ Welcome to the dnd wiki!
 ## Table of Contents
 * [Introduction](#summary)
 * [How to Play](#technologies)
-- Skill Test
-- Combat
+  - Skill Test
+  - Combat
 * [Character Creation](#building)
 * [Items](/items.md)
