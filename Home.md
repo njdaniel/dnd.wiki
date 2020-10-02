@@ -31,3 +31,8 @@ Welcome to the dnd wiki!
   - Entertainment
   - Housing and Property
   - Illumination
+  - Lodging and Tavern(food, drink)
+  - Medicine
+  - Wilderness needs
+  - Crafting
+  - Trade goods
