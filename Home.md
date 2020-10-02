@@ -1,6 +1,6 @@
 Welcome to the dnd wiki!
 
-# Dulcimers and Drekavacs
+# Dungeons and Drekavacs
 
 
 ## Table of Contents
