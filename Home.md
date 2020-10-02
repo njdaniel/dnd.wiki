@@ -1,6 +1,6 @@
 Welcome to the dnd wiki!
 
-# Dwarves and Drekavacs
+# Dulcimers and Drekavacs
 
 
 ## Table of Contents
