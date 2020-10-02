@@ -16,4 +16,5 @@ Decisions that characters can make:
  - Speech: shout commands, teamwork call-outs, war-cry intimidation
  - Magic: channel, cast spell
  - Misc: everything else be creative think of something 
+
 DM narratives the combat as it unfolds and resolves conflicts in the order of time and describes the events, outcomes, and final state of the round. To begin the next round. Continue until combat is concluded.
