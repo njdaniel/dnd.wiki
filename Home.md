@@ -1,6 +1,6 @@
 Welcome to the dnd wiki!
 
-# Drekavacs and Dungeons
+# Dwarves and Drekavacs
 
 
 ## Table of Contents
