@@ -1,6 +1,6 @@
 Welcome to the dnd wiki!
 
-# Dungeons and Drekavacs
+# Drunkards and Drekavacs
 
 
 ## Table of Contents
