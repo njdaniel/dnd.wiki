@@ -136,3 +136,35 @@ Determine attack order sI= 8 > 2 fI
   - 2/6 5+; if 5+ is rolled all attacks can be blocked by shield stat, otherwise use regular up to 2 times
   - 1/6 6+; if 6+ is rolled all attacks can be blocked by shield stat, otherwise use regular up to 1 time
 
+
+### Range
+
+#### Types
+
+* Bow
+
+* Crossbow
+
+* Gunpowder
+
+#### How to use
+##### Bow
+
+* Bonus based on Perception. -5 - 5
+* Skill 0: -2; (1-3): +0, (4-6): +1; (7-9): +2; (10): +3 => to 4+ d6 roll
+* Range: WeaponStat + PB + Skill = optimal range; -> 2*(optimal_range): -1 to d6; 2*(op_range)-3*(op_range): -2 to d6.
+* Stats for each weapon
+* 1sec load, 1sec draw, 1sec aim, 2sec for take aim (+1)
+* large target +1, still/very slow +1
+* no aim -2, small -1, fast -1, light cover -1, heavy cover -2
+* need to be able to see at some point in the round
+
+##### Crossbow
+
+* Like bow, longer reload, faster initial aim 300ms vs 750-1000ms
+
+##### Gunpowder
+
+* Like crossbow long reload, rarer, good vs armor
+
+
