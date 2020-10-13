@@ -116,3 +116,23 @@ Determine attack order sI= 8 > 2 fI
 
 
 \*Can be altered. Ex heavy swing from a 2h-axe takes ~2sec and would just roll 1die
+
+
+### Shields
+
+#### Types
+*Buckler +1/6+
+
+* Kite/Round 3+/3+
+
+* Tower 3+ for melee/2+ for range per %of shield up
+
+  - Shield bonus doesnt have to be used (eg 2+ save)
+
+  - 6/6 no roll; all attacks can be blocked by shield
+  - 5/6 2+; if 2+ is rolled all attacks can be blocked by shield stat, otherwise use regular up to 5 times
+  - 4/6 3+; if 3+ is rolled all attacks can be blocked by shield, otherwise user regular up to 4 times
+  - 3/6 4+; if 4+ is rolled all attacks can be blocked by shield stat, otherwise use regular up to 3 times
+  - 2/6 5+; if 5+ is rolled all attacks can be blocked by shield stat, otherwise use regular up to 2 times
+  - 1/6 6+; if 6+ is rolled all attacks can be blocked by shield stat, otherwise use regular up to 1 time
+
