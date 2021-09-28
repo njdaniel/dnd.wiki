@@ -128,6 +128,8 @@ Determine attack order sI= 8 > 2 fI
 * Tower 3+ for melee/2+ for range per %of shield up
 
   - Shield bonus doesnt have to be used (eg 2+ save)
+   
+*edit_comment: are the below stats for range..?
 
   - 6/6 no roll; all attacks can be blocked by shield
   - 5/6 2+; if 2+ is rolled all attacks can be blocked by shield stat, otherwise use regular up to 5 times
@@ -135,6 +137,22 @@ Determine attack order sI= 8 > 2 fI
   - 3/6 4+; if 4+ is rolled all attacks can be blocked by shield stat, otherwise use regular up to 3 times
   - 2/6 5+; if 5+ is rolled all attacks can be blocked by shield stat, otherwise use regular up to 2 times
   - 1/6 6+; if 6+ is rolled all attacks can be blocked by shield stat, otherwise use regular up to 1 time
+
+alternative for shield blocks:
+  - +1 to block Combat roll. eg. tCBB(total Combat Blocking Bonus) = tCB + 1
+  - successful blocks generate another block die
+  - only can block 90degree frontal attacks
+  - unused original block die can be used for shield bash
+
+#### Additional topics:
+  - dual wielding 
+  - 2-hander
+  - polearm
+  - sneak attack
+  - teamwork
+  - flanking
+  - dif weapon damages
+  - repostle
 
 
 ### Range
